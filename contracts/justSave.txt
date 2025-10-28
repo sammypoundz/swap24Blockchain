@@ -1,0 +1,4 @@
+🚀 Deploying with account: 0xaE0A09E6aE4Fc15545309c9A91fec72e165A5277
+✅ Transfer deployed, tx hash: 0x5015b8c5f39bd6649b250af5b81617b3d097d76bc15e77d90bf93d71023e6b12
+✅ MockToken deployed, tx hash: 0x86e99b0c43d646649413a7bfa1fbe73fb0fabc3a10753a75cef854461802d54e
+0x36edca484028ec95e96d20d5a68e07061c3630da
